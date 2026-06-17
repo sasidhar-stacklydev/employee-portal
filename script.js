@@ -1,12 +1,11 @@
 // 1. Store employee name using var
-var employeeName = "Sasidhar";
+var employeeName = "Sasidhar Kondapaneni";
 
 // 2. Store employee age using let
-let employeeAge = 22;
+let employeeAge = 24;
 
 // 3. Store company name using const
 const companyName = "Stackly";
-
 // 4. Print all details
 console.log("Employee Name :", employeeName);
 console.log("Employee Age :", employeeAge);
@@ -37,6 +36,6 @@ console.warn("Task submitted successfully");
 console.error("Task submission failed");
 
 // Bonus Task
-employeeAge = 23;
+employeeAge = 25;
 
 console.log("Updated Employee Age :", employeeAge);
